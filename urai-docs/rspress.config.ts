@@ -20,6 +20,8 @@ export default defineConfig({
   logo: '/urai.jpg',
   logoText: 'URAI (உரை)',
 
+  webMcp: true,
+
   themeConfig: {
     footer: {
       message:
