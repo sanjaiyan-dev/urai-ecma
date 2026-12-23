@@ -80,7 +80,8 @@ impl MarkdownContentBuilder {
             out.push_str(&format!("### File: `{}`\n\n", file.relative_path));
 
             let lang = match file.file_path.extension().and_then(|e| e.to_str()) {
-                Some("ts") | Some("tsx") => "typescript",
+                Some("ts") => "typescript",
+                Some("tsx") => "tsx",
                 Some("jsx") => "jsx",
                 _ => "javascript",
             };

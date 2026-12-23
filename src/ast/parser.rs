@@ -22,6 +22,7 @@ pub fn parse_file(
     let syntax = if is_ts {
         Syntax::Typescript(TsSyntax {
             tsx: is_jsx,
+            decorators: true,
             ..Default::default()
         })
     } else {

@@ -318,11 +318,14 @@ impl Visit for ComponentBodyInspector {
             && let Expr::Ident(ident) = &**callee_expr
         {
             let name = ident.sym.as_str();
-            if name.starts_with("use") {
+            if name.starts_with("use")
+                && name.chars().nth(3).is_some_and(|c| c.is_ascii_uppercase())
+            {
                 if !self.hooks_used.contains(&name.to_string()) {
                     self.hooks_used.push(name.to_string());
                 }
-                if name == "useEffect" || name == "useLayoutEffect" {
+                if name == "useEffect" || name == "useLayoutEffect" || name == "useInsertionEffect"
+                {
                     self.effect_count += 1;
                 }
             }
