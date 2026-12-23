@@ -1,7 +1,6 @@
 > For AI agents: the complete documentation index is available at https://sanjaiyan-dev.github.io/urai-ecma/llms.txt, the full documentation bundle is available at https://sanjaiyan-dev.github.io/urai-ecma/llms-full.txt.
 
-# `urai.config`
- API Reference (நிரலாக்க இடைமுகக் குறிப்பேடு)
+# `urai.config` API Reference (நிரலாக்க இடைமுகக் குறிப்பேடு)
 
 `urai-ecma` reads its runtime configuration from `urai.config.jsonc` or `urai.config.json` in your current working directory. The parser is powered by the Rust **`json5`** engine, natively supporting single-line comments (`//`), multi-line comments (`/* */`), trailing commas, and unquoted identifiers.
 
@@ -163,11 +162,11 @@ The base URL of an active local or remote Ollama server (typically `http://local
 
 The specific model tag pulled into your Ollama instance to use for semantic code summarization. High-speed, instruction-following small parameter models are recommended to minimize latency.
 
-| Recommended Model                  | Best For                               | Typical Latency / Function |
-| :--------------------------------- | :------------------------------------- | :------------------------- |
-| **`gemma4:latest`** / **`gemma4`** | Maximum throughput, low VRAM footprint | \~80ms                     |
-| **`llama3.2:3b`** / **`llama3.2`** | High precision, complex method logic   | \~110ms                    |
-| **`qwen2.5-coder:1.5b`**           | Dedicated code understanding           | \~70ms                     |
+| Recommended Model | Best For | Typical Latency / Function |
+| :- | :- | :- |
+| **`gemma4:latest`** / **`gemma4`** | Maximum throughput, low VRAM footprint | \~80ms |
+| **`llama3.2:3b`** / **`llama3.2`** | High precision, complex method logic | \~110ms |
+| **`qwen2.5-coder:1.5b`** | Dedicated code understanding | \~70ms |
 
 ```jsonc
 "ollama_modelname": "gemma4:latest"
@@ -196,8 +195,7 @@ JSX Opening Element: <div className="..." style="...">
 
 #### Mode Breakdown
 
-#### 1. `"remove"`
- Default
+#### 1. `"remove"` Default
 
 Strips static string literals when their length exceeds `tailwind_threshold`. **Crucially preserves dynamic expressions** (`JSXExprContainer`) such as `clsx()`, `cn()`, and ternary conditions.
 
@@ -360,24 +358,23 @@ graph LR;
 
 Every config option maps directly to an equivalent CLI flag:
 
-| JSON Key                        | CLI Equivalent                            | Type      | Default    |
-| :------------------------------ | :---------------------------------------- | :-------- | :--------- |
-| `input_project`                 | `-i`, `--input-project <PATH>`            | `PathBuf` | _Required_ |
-| `output_file`                   | `-o`, `--output-file <PATH>`              | `PathBuf` | _Required_ |
-| `ollama_endpoint`               | `-e`, `--ollama-endpoint <URL>`           | `Url`     | `null`     |
-| `ollama_modelname`              | `-m`, `--ollama-modelname <NAME>`         | `string`  | `"gemma2"` |
-| `tailwind_mode`                 | `--tailwind-mode <MODE>`                  | `string`  | `"remove"` |
-| `tailwind_threshold`            | `--tailwind-threshold <CHARS>`            | `usize`   | `96`       |
-| `summarize_functions`           | `--summarize-functions <BOOL>`            | `bool`    | `true`     |
-| `summarize_functions_threshold` | `--summarize-functions-threshold <LINES>` | `usize`   | `5`        |
-| `generate_route_table`          | `--generate-route-table <BOOL>`           | `bool`    | `true`     |
-| `analyze_react_components`      | `--analyze-react-components <BOOL>`       | `bool`    | `true`     |
-| `generate_file_graph`           | `--generate-file-graph <BOOL>`            | `bool`    | `true`     |
+| JSON Key | CLI Equivalent | Type | Default |
+| :- | :- | :- | :- |
+| `input_project` | `-i`, `--input-project <PATH>` | `PathBuf` | _Required_ |
+| `output_file` | `-o`, `--output-file <PATH>` | `PathBuf` | _Required_ |
+| `ollama_endpoint` | `-e`, `--ollama-endpoint <URL>` | `Url` | `null` |
+| `ollama_modelname` | `-m`, `--ollama-modelname <NAME>` | `string` | `"gemma2"` |
+| `tailwind_mode` | `--tailwind-mode <MODE>` | `string` | `"remove"` |
+| `tailwind_threshold` | `--tailwind-threshold <CHARS>` | `usize` | `96` |
+| `summarize_functions` | `--summarize-functions <BOOL>` | `bool` | `true` |
+| `summarize_functions_threshold` | `--summarize-functions-threshold <LINES>` | `usize` | `5` |
+| `generate_route_table` | `--generate-route-table <BOOL>` | `bool` | `true` |
+| `analyze_react_components` | `--analyze-react-components <BOOL>` | `bool` | `true` |
+| `generate_file_graph` | `--generate-file-graph <BOOL>` | `bool` | `true` |
 
 ***
 
 ## Production Recipes
-
 
 **Full-Stack Next.js (Fast / Offline)**
 
@@ -394,7 +391,6 @@ Every config option maps directly to an equivalent CLI flag:
   "generate_file_graph": true
 }
 ```
-
 
 **Design System & UI Review (Ollama Powered)**
 
@@ -415,7 +411,6 @@ Every config option maps directly to an equivalent CLI flag:
 }
 ```
 
-
 **Pure Backend Microservice (NestJS / Fastify)**
 
 ```jsonc
@@ -432,13 +427,11 @@ Every config option maps directly to an equivalent CLI flag:
 }
 ```
 
-
 ***
 
 ## 🛠️ Interactive Configuration Architect
 
 Design, tweak, test presets, and export your configuration file right inside this interactive studio:
-
 
 Interactive Studiov0 Schema Compliant
 
@@ -478,13 +471,13 @@ Local Ollama
 
 🧠 Function & Method Stubs
 
-Enable `summarize_functions`
+[x] Enable `summarize_functions`
 
 `summarize_functions_threshold`5 lines
 
 🦙 Ollama Local AI
 
-Enabled
+[x] Enabled
 
 `ollama_endpoint`
 
@@ -492,7 +485,7 @@ Enabled
 
 gemma4gemma2:2bllama3.2qwen2.5-coder:1.5bmistral
 
-🛣️ `generate_route_table`⚛️ `analyze_react_components`📁 `generate_file_graph`
+[x] 🛣️ `generate_route_table`[x] ⚛️ `analyze_react_components`[x] 📁 `generate_file_graph`
 
 Generated urai.config.jsoncDirectly recognized by urai-ecma
 

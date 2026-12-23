@@ -443,11 +443,14 @@ url: https://sanjaiyan-dev.github.io/urai-ecma/guide/introduction.md
 
 # The Philosophy of URAI (உரை)
 
-
 Rust SWC Core
+
 Attention Budget Optimizer
+
 Rayon Multi-Core
+
 Foyer Hybrid Cache
+
 Tiktoken o200k BPE
 
 > **“உரை” (_Urai_)** in classical Tamil translates to _reasoned exposition, critical discourse, structural commentary, or analytical narrative_.
@@ -457,7 +460,6 @@ Tiktoken o200k BPE
 ## 📊 Live Interactive BPE Telemetry Simulator
 
 Explore how `urai-ecma` compresses real-world source trees down to their syntactic essence while preserving interfaces, routing tables, and component lifecycles. Drag the codebase size slider to model your project:
-
 
 Interactive Token TelemetryBPE o200k Engine
 
@@ -506,7 +508,6 @@ Down from 2.66s raw
 ## ⚡ Interactive Engine Deconstruction
 
 Inspect how `urai-ecma` executes internally across its 5-stage compiler pipeline. Click between the stages below to see how code is crawled, parsed into SWC nodes, mutated, and cached via Foyer:
-
 
 ⚡ Rust Compiler Deconstruction HUDInteractive Pipeline
 
@@ -566,6 +567,7 @@ return (
 );
 ````
 
+
 ***
 
 ## 🏛️ The Classical Inspiration: The Art of _"உரை எழுதுதல்"_ (Urai Ezhuthudhal)
@@ -578,13 +580,16 @@ Celebrated _Uraiyāsiriyars_ (master commentators) like **Parimelazhagar** (ப�
 2. Stripping linguistic ornamentation that could obscure meaning.
 3. Exposing grammar, intent, and relationships for reasoned debate.
 
+> **The Modern Software Parallel**
+> 
+> Today, enterprise JavaScript and TypeScript codebases are the **epic literatures of modern software engineering**. Spanning hundreds of directories across Next.js, React, Node.js, and Express, they are laden with repetitive utility classes, nested loops, boilerplate type casts, and mechanical handlers.
+> 
+> When feeding these systems to an LLM:
+> 
+> - **The model does not need raw syntactic exhaustion**—it requires the structural anatomy, API contracts, state flows, and component signatures.
+> - **`urai-ecma` acts as the modern _Uraiyāsiriyar_**: reading your codebase via its Abstract Syntax Tree (AST), pruning styling bloat and loop mechanics, and writing a structured, token-dense **"உரை" (Prompt Commentary)** engineered for AI reasoning.
 
-The Modern Software Parallel
 
-Today, enterprise JavaScript and TypeScript codebases are the **epic literatures of modern software engineering**. Spanning hundreds of directories across Next.js, React, Node.js, and Express, they are laden with repetitive utility classes, nested loops, boilerplate type casts, and mechanical handlers.
-When feeding these systems to an LLM:
-- **The model does not need raw syntactic exhaustion**—it requires the structural anatomy, API contracts, state flows, and component signatures.
-- **`urai-ecma` acts as the modern _Uraiyāsiriyar_**: reading your codebase via its Abstract Syntax Tree (AST), pruning styling bloat and loop mechanics, and writing a structured, token-dense **"உரை" (Prompt Commentary)** engineered for AI reasoning.
 
 ***
 
@@ -722,7 +727,6 @@ When functions exceed threshold lines (default: 5 lines):
 
 Compare a raw React component against the output synthesized by `urai-ecma`:
 
-
 **❌ Raw Input (Token Exhaustive)**
 
 ```tsx
@@ -773,7 +777,6 @@ export function BillingDashboard({ accountId, onInvoicePaid }: BillingProps) {
 }
 ```
 
-
 **✅ URAI Synthesized Prompt (Architectural Signal)**
 
 ````markdown
@@ -810,8 +813,8 @@ export function BillingDashboard({ accountId, onInvoicePaid }: BillingProps) {
 }
 
 ````
-_Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dynamic styling, typed props, state variables, and hook lifecycles remain completely intact._
 
+_Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dynamic styling, typed props, state variables, and hook lifecycles remain completely intact._
 
 ***
 
@@ -819,21 +822,21 @@ _Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dy
 
 Explore the operational guides to integrate `urai-ecma` into your engineering workflow:
 
-
 [⚡ Installation & Quick Start
 
 Install prebuilt binaries via Shell, PowerShell, npm, or Cargo in seconds.
 
+](/urai-ecma/guide/quick-start)
 
-](/urai-ecma/guide/quick-start)[🌳 Compiler Pipeline
+[🌳 Compiler Pipeline
 
 Deep dive into the SWC visitor pattern, Foyer hybrid caching, and Rayon threading.
 
+](/urai-ecma/architecture/engine-internals)
 
-](/urai-ecma/architecture/engine-internals)[🛠️ CLI & Config Reference
+[🛠️ CLI & Config Reference
 
 Complete reference for all CLI arguments, environment variables, and config options.
-
 
 ](/urai-ecma/reference/config)
 
@@ -846,10 +849,12 @@ url: https://sanjaiyan-dev.github.io/urai-ecma/guide/quick-start.md
 
 # Quick Start (விரைவு தொடக்கம்)
 
-
 v0.1.1 Active
+
 Multi-Platform Binaries
+
 \< 60s Setup
+
 Zero Dependencies
 
 Transform raw enterprise repositories into token-dense, architecturally intact Markdown prompts. Go from zero to your first synthesized LLM prompt in **4 simple steps**.
@@ -858,7 +863,6 @@ Transform raw enterprise repositories into token-dense, architecturally intact M
 
 Select your target operating system or package ecosystem:
 
-
 **🐧 macOS & Linux (Shell)**
 
 ```bash
@@ -866,14 +870,12 @@ Select your target operating system or package ecosystem:
 curl --proto '=https' --tlsv1.2 -LsSf https://github.com/sanjaiyan-dev/urai-ecma/releases/download/v0.1.1/urai-ecma-installer.sh | sh
 ```
 
-
 **🪟 Windows (PowerShell)**
 
 ```powershell
 # Installs prebuilt Windows x86_64 binary
 powershell -ExecutionPolicy Bypass -c "irm https://github.com/sanjaiyan-dev/urai-ecma/releases/download/v0.1.1/urai-ecma-installer.ps1 | iex"
 ```
-
 
 **📦 Node.js (npm / pnpm / bun)**
 
@@ -898,6 +900,9 @@ bun add -g urai-ecma
 deno add -g npm:urai-ecma
 ```
 
+```sh [vlt]
+vlt install -g urai-ecma
+```
 
 **🦀 Rust (Cargo)**
 
@@ -905,7 +910,6 @@ deno add -g npm:urai-ecma
 # Build from source via crates.io with native CPU optimizations
 cargo install urai-ecma
 ```
-
 
 ### Verify Installation
 
@@ -920,13 +924,16 @@ urai-ecma --version
 
 ## 🚀 Step-by-Step Workflow
 
-
 ### Step 1: Scaffold Configuration
+
 Run `urai-ecma create` in the root of your project directory:
+
 ```bash
 urai-ecma create
 ```
+
 This generates a commented `urai.config.jsonc` file formatted in **JSON5** (allowing comments and trailing commas):
+
 ```jsonc
 {
     "$schema": "https://sanjaiyan-dev.github.io/urai-ecma/json-schema/v0/config.schema.json",
@@ -970,13 +977,18 @@ This generates a commented `urai.config.jsonc` file formatted in **JSON5** (allo
 }
 ```
 
-Precedence Hierarchy
+> **Precedence Hierarchy**
+> 
+> CLI runtime flags always override settings in `urai.config.jsonc`. If no config file is detected, `urai-ecma` uses defaults.
 
-CLI runtime flags always override settings in `urai.config.jsonc`. If no config file is detected, `urai-ecma` uses defaults.
+
 
 ***
+
 ### Step 2: Execute Codebase Synthesis
+
 Run the compiler against your project directory:
+
 ```bash
 # Using the active configuration file:
 urai-ecma
@@ -984,7 +996,9 @@ urai-ecma
 # Or via explicit CLI flags:
 urai-ecma -i ./src -o ./prompt.md --tailwind-mode remove
 ```
+
 Watch the multi-threaded **Rayon + SWC engine** process your codebase:
+
 ```text
 🚀 [urai-ecma] Starting AST Analysis on project: ./src
 🔍 Found 48 source file(s) for analysis.
@@ -1000,15 +1014,20 @@ Watch the multi-threaded **Rayon + SWC engine** process your codebase:
 🎉 Reduction: -81.74% tokens saved! (Saved ~108,260 tokens)
 ============================================================
 ```
+
 ***
+
 ### Step 3: Inspect the Synthesized Prompt
+
 Open `prompt.md`. Instead of noisy utility strings and imperative loops, you will find:
+
 1. **`package.json` Project Architecture**: Version, dependencies, and stack overview.
 2. **ASCII Project Hierarchy**: Clean directory layout honoring `.gitignore`.
 3. **Mermaid Dependency Graph**: Dynamic import/export relationship maps.
 4. **Backend API Route Table**: Auto-discovered endpoints (Express, Fastify, Next.js App Router, NestJS).
 5. **React Component Breakdowns**: Typed props, hook side-effects, state variables, and handlers.
 6. **AST-Pruned Source Code**: Core functions converted into structural stubs with dynamic JSX intact.
+
 ```markdown
 ## Backend API Route Table
 | Framework | Method | Path | Handler | File Location |
@@ -1022,13 +1041,16 @@ Open `prompt.md`. Instead of noisy utility strings and imperative loops, you wil
 - **Hooks**: Uses `useState, useEffect` (Side-Effects: 1)
 - **Rendered Tree**: `<div>, <Avatar>, <Badge>, <Button>`
 ```
+
 ***
+
 ### Step 4: Dispatch to Your Frontier LLM
+
 Copy `prompt.md` into your LLM workflow:
 
 💬 Claude 3.5 / 3.7 Sonnet
 
-Upload <code>prompt.md</code> directly to Projects or chat. Prevents attention dilution and cuts prefill costs by \~80%.
+Upload `prompt.md` directly to Projects or chat. Prevents attention dilution and cuts prefill costs by \~80%.
 
 🧠 ChatGPT (GPT-4o / o3)
 
@@ -1036,7 +1058,7 @@ Fits entire enterprise systems into prompt memory with zero rate-limit (TPM) thr
 
 ⚡ Cursor & Copilot
 
-Reference <code>@prompt.md</code> in your agent context for high-precision, repo-wide refactors.
+Reference `@prompt.md` in your agent context for high-precision, repo-wide refactors.
 
 ***
 
@@ -1090,7 +1112,7 @@ urai-ecma -i ./src -o ./ai-prompt.md \
 
 ### 2. Persistent Foyer Hybrid Caching
 
-When Ollama summarization is enabled, results are cached in `.urai-cache/` at your project root using **Sha512\_256** hash keys and **Zstd** block compression. Subsequent runs complete in **milliseconds** because identical functions skip LLM inference entirely.
+When Ollama summarization is enabled, results are cached in `.urai-cache/` at your project root using **Sha512_256** hash keys and **Zstd** block compression. Subsequent runs complete in **milliseconds** because identical functions skip LLM inference entirely.
 
 ```bash
 # To clear cached AI function summaries:
@@ -1131,8 +1153,7 @@ url: https://sanjaiyan-dev.github.io/urai-ecma/reference/config.md
 
 > For AI agents: the complete documentation index is available at https://sanjaiyan-dev.github.io/urai-ecma/llms.txt, the full documentation bundle is available at https://sanjaiyan-dev.github.io/urai-ecma/llms-full.txt.
 
-# `urai.config`
- API Reference (நிரலாக்க இடைமுகக் குறிப்பேடு)
+# `urai.config` API Reference (நிரலாக்க இடைமுகக் குறிப்பேடு)
 
 `urai-ecma` reads its runtime configuration from `urai.config.jsonc` or `urai.config.json` in your current working directory. The parser is powered by the Rust **`json5`** engine, natively supporting single-line comments (`//`), multi-line comments (`/* */`), trailing commas, and unquoted identifiers.
 
@@ -1294,11 +1315,11 @@ The base URL of an active local or remote Ollama server (typically `http://local
 
 The specific model tag pulled into your Ollama instance to use for semantic code summarization. High-speed, instruction-following small parameter models are recommended to minimize latency.
 
-| Recommended Model                  | Best For                               | Typical Latency / Function |
-| :--------------------------------- | :------------------------------------- | :------------------------- |
-| **`gemma4:latest`** / **`gemma4`** | Maximum throughput, low VRAM footprint | \~80ms                     |
-| **`llama3.2:3b`** / **`llama3.2`** | High precision, complex method logic   | \~110ms                    |
-| **`qwen2.5-coder:1.5b`**           | Dedicated code understanding           | \~70ms                     |
+| Recommended Model | Best For | Typical Latency / Function |
+| :- | :- | :- |
+| **`gemma4:latest`** / **`gemma4`** | Maximum throughput, low VRAM footprint | \~80ms |
+| **`llama3.2:3b`** / **`llama3.2`** | High precision, complex method logic | \~110ms |
+| **`qwen2.5-coder:1.5b`** | Dedicated code understanding | \~70ms |
 
 ```jsonc
 "ollama_modelname": "gemma4:latest"
@@ -1327,8 +1348,7 @@ JSX Opening Element: <div className="..." style="...">
 
 #### Mode Breakdown
 
-#### 1. `"remove"`
- Default
+#### 1. `"remove"` Default
 
 Strips static string literals when their length exceeds `tailwind_threshold`. **Crucially preserves dynamic expressions** (`JSXExprContainer`) such as `clsx()`, `cn()`, and ternary conditions.
 
@@ -1491,24 +1511,23 @@ graph LR;
 
 Every config option maps directly to an equivalent CLI flag:
 
-| JSON Key                        | CLI Equivalent                            | Type      | Default    |
-| :------------------------------ | :---------------------------------------- | :-------- | :--------- |
-| `input_project`                 | `-i`, `--input-project <PATH>`            | `PathBuf` | _Required_ |
-| `output_file`                   | `-o`, `--output-file <PATH>`              | `PathBuf` | _Required_ |
-| `ollama_endpoint`               | `-e`, `--ollama-endpoint <URL>`           | `Url`     | `null`     |
-| `ollama_modelname`              | `-m`, `--ollama-modelname <NAME>`         | `string`  | `"gemma2"` |
-| `tailwind_mode`                 | `--tailwind-mode <MODE>`                  | `string`  | `"remove"` |
-| `tailwind_threshold`            | `--tailwind-threshold <CHARS>`            | `usize`   | `96`       |
-| `summarize_functions`           | `--summarize-functions <BOOL>`            | `bool`    | `true`     |
-| `summarize_functions_threshold` | `--summarize-functions-threshold <LINES>` | `usize`   | `5`        |
-| `generate_route_table`          | `--generate-route-table <BOOL>`           | `bool`    | `true`     |
-| `analyze_react_components`      | `--analyze-react-components <BOOL>`       | `bool`    | `true`     |
-| `generate_file_graph`           | `--generate-file-graph <BOOL>`            | `bool`    | `true`     |
+| JSON Key | CLI Equivalent | Type | Default |
+| :- | :- | :- | :- |
+| `input_project` | `-i`, `--input-project <PATH>` | `PathBuf` | _Required_ |
+| `output_file` | `-o`, `--output-file <PATH>` | `PathBuf` | _Required_ |
+| `ollama_endpoint` | `-e`, `--ollama-endpoint <URL>` | `Url` | `null` |
+| `ollama_modelname` | `-m`, `--ollama-modelname <NAME>` | `string` | `"gemma2"` |
+| `tailwind_mode` | `--tailwind-mode <MODE>` | `string` | `"remove"` |
+| `tailwind_threshold` | `--tailwind-threshold <CHARS>` | `usize` | `96` |
+| `summarize_functions` | `--summarize-functions <BOOL>` | `bool` | `true` |
+| `summarize_functions_threshold` | `--summarize-functions-threshold <LINES>` | `usize` | `5` |
+| `generate_route_table` | `--generate-route-table <BOOL>` | `bool` | `true` |
+| `analyze_react_components` | `--analyze-react-components <BOOL>` | `bool` | `true` |
+| `generate_file_graph` | `--generate-file-graph <BOOL>` | `bool` | `true` |
 
 ***
 
 ## Production Recipes
-
 
 **Full-Stack Next.js (Fast / Offline)**
 
@@ -1525,7 +1544,6 @@ Every config option maps directly to an equivalent CLI flag:
   "generate_file_graph": true
 }
 ```
-
 
 **Design System & UI Review (Ollama Powered)**
 
@@ -1546,7 +1564,6 @@ Every config option maps directly to an equivalent CLI flag:
 }
 ```
 
-
 **Pure Backend Microservice (NestJS / Fastify)**
 
 ```jsonc
@@ -1563,13 +1580,11 @@ Every config option maps directly to an equivalent CLI flag:
 }
 ```
 
-
 ***
 
 ## 🛠️ Interactive Configuration Architect
 
 Design, tweak, test presets, and export your configuration file right inside this interactive studio:
-
 
 Interactive Studiov0 Schema Compliant
 
@@ -1609,13 +1624,13 @@ Local Ollama
 
 🧠 Function & Method Stubs
 
-Enable `summarize_functions`
+[x] Enable `summarize_functions`
 
 `summarize_functions_threshold`5 lines
 
 🦙 Ollama Local AI
 
-Enabled
+[x] Enabled
 
 `ollama_endpoint`
 
@@ -1623,7 +1638,7 @@ Enabled
 
 gemma4gemma2:2bllama3.2qwen2.5-coder:1.5bmistral
 
-🛣️ `generate_route_table`⚛️ `analyze_react_components`📁 `generate_file_graph`
+[x] 🛣️ `generate_route_table`[x] ⚛️ `analyze_react_components`[x] 📁 `generate_file_graph`
 
 Generated urai.config.jsoncDirectly recognized by urai-ecma
 

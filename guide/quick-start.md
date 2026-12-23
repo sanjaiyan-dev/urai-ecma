@@ -2,10 +2,12 @@
 
 # Quick Start (விரைவு தொடக்கம்)
 
-
 v0.1.1 Active
+
 Multi-Platform Binaries
+
 \< 60s Setup
+
 Zero Dependencies
 
 Transform raw enterprise repositories into token-dense, architecturally intact Markdown prompts. Go from zero to your first synthesized LLM prompt in **4 simple steps**.
@@ -14,7 +16,6 @@ Transform raw enterprise repositories into token-dense, architecturally intact M
 
 Select your target operating system or package ecosystem:
 
-
 **🐧 macOS & Linux (Shell)**
 
 ```bash
@@ -22,14 +23,12 @@ Select your target operating system or package ecosystem:
 curl --proto '=https' --tlsv1.2 -LsSf https://github.com/sanjaiyan-dev/urai-ecma/releases/download/v0.1.1/urai-ecma-installer.sh | sh
 ```
 
-
 **🪟 Windows (PowerShell)**
 
 ```powershell
 # Installs prebuilt Windows x86_64 binary
 powershell -ExecutionPolicy Bypass -c "irm https://github.com/sanjaiyan-dev/urai-ecma/releases/download/v0.1.1/urai-ecma-installer.ps1 | iex"
 ```
-
 
 **📦 Node.js (npm / pnpm / bun)**
 
@@ -54,6 +53,9 @@ bun add -g urai-ecma
 deno add -g npm:urai-ecma
 ```
 
+```sh [vlt]
+vlt install -g urai-ecma
+```
 
 **🦀 Rust (Cargo)**
 
@@ -61,7 +63,6 @@ deno add -g npm:urai-ecma
 # Build from source via crates.io with native CPU optimizations
 cargo install urai-ecma
 ```
-
 
 ### Verify Installation
 
@@ -76,13 +77,16 @@ urai-ecma --version
 
 ## 🚀 Step-by-Step Workflow
 
-
 ### Step 1: Scaffold Configuration
+
 Run `urai-ecma create` in the root of your project directory:
+
 ```bash
 urai-ecma create
 ```
+
 This generates a commented `urai.config.jsonc` file formatted in **JSON5** (allowing comments and trailing commas):
+
 ```jsonc
 {
     "$schema": "https://sanjaiyan-dev.github.io/urai-ecma/json-schema/v0/config.schema.json",
@@ -126,13 +130,18 @@ This generates a commented `urai.config.jsonc` file formatted in **JSON5** (allo
 }
 ```
 
-Precedence Hierarchy
+> **Precedence Hierarchy**
+> 
+> CLI runtime flags always override settings in `urai.config.jsonc`. If no config file is detected, `urai-ecma` uses defaults.
 
-CLI runtime flags always override settings in `urai.config.jsonc`. If no config file is detected, `urai-ecma` uses defaults.
+
 
 ***
+
 ### Step 2: Execute Codebase Synthesis
+
 Run the compiler against your project directory:
+
 ```bash
 # Using the active configuration file:
 urai-ecma
@@ -140,7 +149,9 @@ urai-ecma
 # Or via explicit CLI flags:
 urai-ecma -i ./src -o ./prompt.md --tailwind-mode remove
 ```
+
 Watch the multi-threaded **Rayon + SWC engine** process your codebase:
+
 ```text
 🚀 [urai-ecma] Starting AST Analysis on project: ./src
 🔍 Found 48 source file(s) for analysis.
@@ -156,15 +167,20 @@ Watch the multi-threaded **Rayon + SWC engine** process your codebase:
 🎉 Reduction: -81.74% tokens saved! (Saved ~108,260 tokens)
 ============================================================
 ```
+
 ***
+
 ### Step 3: Inspect the Synthesized Prompt
+
 Open `prompt.md`. Instead of noisy utility strings and imperative loops, you will find:
+
 1. **`package.json` Project Architecture**: Version, dependencies, and stack overview.
 2. **ASCII Project Hierarchy**: Clean directory layout honoring `.gitignore`.
 3. **Mermaid Dependency Graph**: Dynamic import/export relationship maps.
 4. **Backend API Route Table**: Auto-discovered endpoints (Express, Fastify, Next.js App Router, NestJS).
 5. **React Component Breakdowns**: Typed props, hook side-effects, state variables, and handlers.
 6. **AST-Pruned Source Code**: Core functions converted into structural stubs with dynamic JSX intact.
+
 ```markdown
 ## Backend API Route Table
 | Framework | Method | Path | Handler | File Location |
@@ -178,13 +194,16 @@ Open `prompt.md`. Instead of noisy utility strings and imperative loops, you wil
 - **Hooks**: Uses `useState, useEffect` (Side-Effects: 1)
 - **Rendered Tree**: `<div>, <Avatar>, <Badge>, <Button>`
 ```
+
 ***
+
 ### Step 4: Dispatch to Your Frontier LLM
+
 Copy `prompt.md` into your LLM workflow:
 
 💬 Claude 3.5 / 3.7 Sonnet
 
-Upload <code>prompt.md</code> directly to Projects or chat. Prevents attention dilution and cuts prefill costs by \~80%.
+Upload `prompt.md` directly to Projects or chat. Prevents attention dilution and cuts prefill costs by \~80%.
 
 🧠 ChatGPT (GPT-4o / o3)
 
@@ -192,7 +211,7 @@ Fits entire enterprise systems into prompt memory with zero rate-limit (TPM) thr
 
 ⚡ Cursor & Copilot
 
-Reference <code>@prompt.md</code> in your agent context for high-precision, repo-wide refactors.
+Reference `@prompt.md` in your agent context for high-precision, repo-wide refactors.
 
 ***
 
@@ -246,7 +265,7 @@ urai-ecma -i ./src -o ./ai-prompt.md \
 
 ### 2. Persistent Foyer Hybrid Caching
 
-When Ollama summarization is enabled, results are cached in `.urai-cache/` at your project root using **Sha512\_256** hash keys and **Zstd** block compression. Subsequent runs complete in **milliseconds** because identical functions skip LLM inference entirely.
+When Ollama summarization is enabled, results are cached in `.urai-cache/` at your project root using **Sha512_256** hash keys and **Zstd** block compression. Subsequent runs complete in **milliseconds** because identical functions skip LLM inference entirely.
 
 ```bash
 # To clear cached AI function summaries:

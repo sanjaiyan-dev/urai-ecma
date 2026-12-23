@@ -2,11 +2,14 @@
 
 # The Philosophy of URAI (உரை)
 
-
 Rust SWC Core
+
 Attention Budget Optimizer
+
 Rayon Multi-Core
+
 Foyer Hybrid Cache
+
 Tiktoken o200k BPE
 
 > **“உரை” (_Urai_)** in classical Tamil translates to _reasoned exposition, critical discourse, structural commentary, or analytical narrative_.
@@ -16,7 +19,6 @@ Tiktoken o200k BPE
 ## 📊 Live Interactive BPE Telemetry Simulator
 
 Explore how `urai-ecma` compresses real-world source trees down to their syntactic essence while preserving interfaces, routing tables, and component lifecycles. Drag the codebase size slider to model your project:
-
 
 Interactive Token TelemetryBPE o200k Engine
 
@@ -65,7 +67,6 @@ Down from 2.66s raw
 ## ⚡ Interactive Engine Deconstruction
 
 Inspect how `urai-ecma` executes internally across its 5-stage compiler pipeline. Click between the stages below to see how code is crawled, parsed into SWC nodes, mutated, and cached via Foyer:
-
 
 ⚡ Rust Compiler Deconstruction HUDInteractive Pipeline
 
@@ -125,6 +126,7 @@ return (
 );
 ````
 
+
 ***
 
 ## 🏛️ The Classical Inspiration: The Art of _"உரை எழுதுதல்"_ (Urai Ezhuthudhal)
@@ -137,13 +139,16 @@ Celebrated _Uraiyāsiriyars_ (master commentators) like **Parimelazhagar** (ப�
 2. Stripping linguistic ornamentation that could obscure meaning.
 3. Exposing grammar, intent, and relationships for reasoned debate.
 
+> **The Modern Software Parallel**
+> 
+> Today, enterprise JavaScript and TypeScript codebases are the **epic literatures of modern software engineering**. Spanning hundreds of directories across Next.js, React, Node.js, and Express, they are laden with repetitive utility classes, nested loops, boilerplate type casts, and mechanical handlers.
+> 
+> When feeding these systems to an LLM:
+> 
+> - **The model does not need raw syntactic exhaustion**—it requires the structural anatomy, API contracts, state flows, and component signatures.
+> - **`urai-ecma` acts as the modern _Uraiyāsiriyar_**: reading your codebase via its Abstract Syntax Tree (AST), pruning styling bloat and loop mechanics, and writing a structured, token-dense **"உரை" (Prompt Commentary)** engineered for AI reasoning.
 
-The Modern Software Parallel
 
-Today, enterprise JavaScript and TypeScript codebases are the **epic literatures of modern software engineering**. Spanning hundreds of directories across Next.js, React, Node.js, and Express, they are laden with repetitive utility classes, nested loops, boilerplate type casts, and mechanical handlers.
-When feeding these systems to an LLM:
-- **The model does not need raw syntactic exhaustion**—it requires the structural anatomy, API contracts, state flows, and component signatures.
-- **`urai-ecma` acts as the modern _Uraiyāsiriyar_**: reading your codebase via its Abstract Syntax Tree (AST), pruning styling bloat and loop mechanics, and writing a structured, token-dense **"உரை" (Prompt Commentary)** engineered for AI reasoning.
 
 ***
 
@@ -281,7 +286,6 @@ When functions exceed threshold lines (default: 5 lines):
 
 Compare a raw React component against the output synthesized by `urai-ecma`:
 
-
 **❌ Raw Input (Token Exhaustive)**
 
 ```tsx
@@ -332,7 +336,6 @@ export function BillingDashboard({ accountId, onInvoicePaid }: BillingProps) {
 }
 ```
 
-
 **✅ URAI Synthesized Prompt (Architectural Signal)**
 
 ````markdown
@@ -369,8 +372,8 @@ export function BillingDashboard({ accountId, onInvoicePaid }: BillingProps) {
 }
 
 ````
-_Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dynamic styling, typed props, state variables, and hook lifecycles remain completely intact._
 
+_Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dynamic styling, typed props, state variables, and hook lifecycles remain completely intact._
 
 ***
 
@@ -378,20 +381,20 @@ _Token count drops from **412 tokens down to 78 tokens** (-81.06% reduction). Dy
 
 Explore the operational guides to integrate `urai-ecma` into your engineering workflow:
 
-
 [⚡ Installation & Quick Start
 
 Install prebuilt binaries via Shell, PowerShell, npm, or Cargo in seconds.
 
+](/urai-ecma/guide/quick-start)
 
-](/urai-ecma/guide/quick-start)[🌳 Compiler Pipeline
+[🌳 Compiler Pipeline
 
 Deep dive into the SWC visitor pattern, Foyer hybrid caching, and Rayon threading.
 
+](/urai-ecma/architecture/engine-internals)
 
-](/urai-ecma/architecture/engine-internals)[🛠️ CLI & Config Reference
+[🛠️ CLI & Config Reference
 
 Complete reference for all CLI arguments, environment variables, and config options.
-
 
 ](/urai-ecma/reference/config)
